@@ -1,1 +1,2 @@
-# For documentation go to https://dynocc.tk
+# Welcome to the DynoCC documentation!
+## Ha. Ha. I lied, go here for the docs: https://dynocc.tk
